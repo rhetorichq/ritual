@@ -21,12 +21,13 @@ a:focus-visible { outline: 2px solid #915006; outline-offset: 6px; }
 h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(76px, 10.5vw, 158px); line-height: .94; letter-spacing: -.065em; font-weight: 400; margin: 0; }
 h1 span { color: #a55609; }
 .hero-bottom { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin-top: 50px; }
-.intro { font-size: clamp(19px, 2vw, 26px); line-height: 1.4; letter-spacing: -.025em; margin: 0; }
-.launch { min-width: 245px; }
+.intro { max-width: 23em; font-size: clamp(19px, 2vw, 26px); line-height: 1.4; letter-spacing: -.025em; margin: 0; }
+.launch { min-width: 245px; max-width: 21rem; line-height: 1.5; }
 .launch p { margin: 0 0 16px; font-size: 13px; color: #645f54; }
 .contact-button { display: flex; justify-content: space-between; gap: 40px; align-items: center; min-height: 52px; padding: 15px 20px; background: #26241e; color: #f9f7f0; border-radius: 4px; font-size: 14px; }
 .contact-button:hover { background: #73420f; }
 .site-footer { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid #d8d5cb; padding: 22px 0; color: #645f54; font-size: 12px; }
+.site-footer nav { display: flex; gap: 20px; }
 .site-footer a { color: #26241e; }
 .skip-link { position: absolute; left: 5%; top: -80px; background: #26241e; color: #fff; padding: 12px 18px; z-index: 10; }
 .skip-link:focus { top: 12px; }
@@ -40,6 +41,6 @@ h1 span { color: #a55609; }
   h1 { font-size: clamp(64px, 15vw, 90px); }
   .hero-bottom { flex-direction: column; align-items: stretch; gap: 34px; margin-top: 34px; }
   .intro { font-size: 20px; }
-  .launch { min-width: 0; }
+  .launch { min-width: 0; max-width: none; }
   .site-footer { flex-direction: column; gap: 10px; padding: 22px 0; font-size: 11px; }
 }

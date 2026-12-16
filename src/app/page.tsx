@@ -12,15 +12,19 @@ export default function Home() {
         <p className="eyebrow"><span className="status-dot" aria-hidden="true" /> A workspace for creators</p>
         <h1>Good work<br />starts with<br /><span>a ritual.</span></h1>
         <div className="hero-bottom">
-          <p className="intro">A place to develop your ideas<br className="desktop-break" /> and move your work forward.</p>
+          <p className="intro">Explore YouTube videos, compare channel performance and plan your next video with AI.</p>
           <div className="launch">
-            <p>Something new is taking shape.</p>
-            <a className="contact-button" href="mailto:contact@rhetoric.so?subject=Hello%20Ritual">Get in touch <span aria-hidden="true">↗</span></a>
+            <p>Sign in with Google to access your team’s workspace. Connecting YouTube Analytics requires separate permission.</p>
+            <a className="contact-button" href="https://app.madeinritual.com/">Open Ritual <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </main>
       <footer className="site-footer">
         <span>Made by <a href="https://rhetoric.so">Rhetoric</a></span>
+        <nav aria-label="Legal">
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms of Service</a>
+        </nav>
         <span>© 2026 Rhetoric Intelligence, Inc.</span>
       </footer>
     </div>
