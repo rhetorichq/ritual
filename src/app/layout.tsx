@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  verification: { google: "84Ayntv3jKTya5WrqnHOHqUpE3RB91y7_vTKsszgN-M" },
   metadataBase: new URL("https://madeinritual.com"),
   title: "Ritual — A workspace for creators",
   description: "A workspace for creators to develop ideas and move their work forward. Made by Rhetoric.",
