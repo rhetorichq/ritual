@@ -5,8 +5,8 @@ import { detectDevice, type Device, type Platform } from "./platform";
 import styles from "./download.module.css";
 
 const downloads = {
-  mac: { title: "Mac", detail: "Apple silicon · macOS 13+ · 347 MB", format: "DMG" },
-  windows: { title: "Windows", detail: "Windows x64 · Unsigned preview · 384 MB", format: "ZIP" },
+  mac: { title: "Mac", detail: "Apple silicon · macOS 13+" },
+  windows: { title: "Windows", detail: "Windows 10+ · x64 · Unsigned preview" },
 };
 
 const notes = {
@@ -14,7 +14,7 @@ const notes = {
   unsupported: "Ritual is available for Mac and Windows.",
   win32: "This Windows installer requires a 64-bit PC.",
   intel: "Ritual for Mac requires an Apple silicon chip.",
-  arm: "This preview is built for x64 PCs. Windows on Arm is untested.",
+  arm: "This installer requires an Intel or AMD x64 PC.",
   unknown: "Apple silicon Mac or Windows x64",
 };
 
@@ -59,8 +59,8 @@ export function DownloadControls() {
   function start(target: Platform) {
     if (menu.current) menu.current.open = false;
     setMessage(target === "mac"
-      ? "Open the DMG, then drag Ritual into Applications."
-      : "Extract the entire ZIP, then open Ritual.exe. Windows may show a security warning.");
+      ? "Open the download, then drag Ritual into Applications."
+      : "Open the installer and follow the steps. Windows may show a security warning.");
   }
   async function copy() {
     try {
@@ -105,7 +105,7 @@ export function DownloadControls() {
               <a key={key} href={`/download/${key}`} onClick={() => start(key)}>
                 <PlatformIcon platform={key} />
                 <span>Ritual for {downloads[key].title}
-                  <small>{key === "mac" ? "Apple silicon · macOS 13+" : "x64 · Unsigned preview"} · {downloads[key].format}</small>
+                  <small>{downloads[key].detail}</small>
                 </span>
                 <Arrow />
               </a>

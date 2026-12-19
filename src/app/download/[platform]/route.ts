@@ -17,7 +17,7 @@ async function installer(request: Request, context: { params: Promise<{ platform
     if (result.status === 307 && location) {
       const url = new URL(location);
       if (url.protocol === "https:" && /^[a-f0-9]{32}\.r2\.cloudflarestorage\.com$/.test(url.host) &&
-          !url.username && !url.password && url.pathname.endsWith(platform === "mac" ? ".dmg" : ".zip")) {
+          !url.username && !url.password && url.pathname.startsWith(platform === "mac" ? "/ritual-beta-releases/darwin-arm64/" : "/ritual-beta-releases/windows-x64/")) {
         return new Response(null, { status: 307, headers: { ...headers, Location: location } });
       }
     }

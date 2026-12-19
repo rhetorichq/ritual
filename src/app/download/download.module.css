@@ -49,7 +49,6 @@
   font-size: 11px;
   line-height: 16px;
   font-weight: 540;
-  font-variant-numeric: tabular-nums;
   letter-spacing: .12em;
 }
 .edition span:first-child { background: var(--copper); }
